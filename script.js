@@ -250,6 +250,46 @@ const SITE_CONFIG = {
       url: 'https://www.tiktok.com/@adil_masters1/video/7557284043838999839',
       label: { ar: 'مختارات TikTok · 06', en: 'TikTok Highlight · 06' },
     },
+    {
+      id: '7508615514793544990',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7508615514793544990',
+      label: { ar: 'مختارات TikTok · 07', en: 'TikTok Highlight · 07' },
+    },
+    {
+      id: '7508613661393456414',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7508613661393456414',
+      label: { ar: 'مختارات TikTok · 08', en: 'TikTok Highlight · 08' },
+    },
+    {
+      id: '7508612374132444447',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7508612374132444447',
+      label: { ar: 'مختارات TikTok · 09', en: 'TikTok Highlight · 09' },
+    },
+    {
+      id: '7508610951155879198',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7508610951155879198',
+      label: { ar: 'مختارات TikTok · 10', en: 'TikTok Highlight · 10' },
+    },
+    {
+      id: '7504255631059111199',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7504255631059111199',
+      label: { ar: 'مختارات TikTok · 11', en: 'TikTok Highlight · 11' },
+    },
+    {
+      id: '7504251713134562591',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7504251713134562591',
+      label: { ar: 'مختارات TikTok · 12', en: 'TikTok Highlight · 12' },
+    },
+    {
+      id: '7461239349061897503',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7461239349061897503',
+      label: { ar: 'مختارات TikTok · 13', en: 'TikTok Highlight · 13' },
+    },
+    {
+      id: '7435261684060605739',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7435261684060605739',
+      label: { ar: 'مختارات TikTok · 14', en: 'TikTok Highlight · 14' },
+    },
   ],
   // Add confirmed live concerts here anytime
   events: [],
@@ -313,6 +353,8 @@ const I18N = {
     'tiktok.title': 'مختارات TikTok',
     'tiktok.viewAll': 'زيارة حساب @adil_masters1',
     'tiktok.watch': 'فتح في TikTok',
+    'tiktok.showMore': 'عرض جميع المقاطع ({n})',
+    'tiktok.showLess': 'عرض أقل',
     'events.eyebrow': 'الجولة المباشرة',
     'events.title': 'الحفلات والفعاليات الحية',
     'events.filterAll': 'الكل',
@@ -412,6 +454,8 @@ const I18N = {
     'tiktok.title': 'TikTok Highlights',
     'tiktok.viewAll': 'Visit @adil_masters1',
     'tiktok.watch': 'Open on TikTok',
+    'tiktok.showMore': 'Show All Videos ({n})',
+    'tiktok.showLess': 'Show Less',
     'events.eyebrow': 'Live Tour',
     'events.title': 'Live Concert Events',
     'events.filterAll': 'All',
@@ -460,6 +504,7 @@ const I18N = {
 let currentLang = 'ar';
 let currentEventFilter = 'all';
 let currentSongFilter = 'all';
+let showAllTikToks = false;
 let currentTrackIndex = 0;
 let isPlaying = false;
 let playbackTimer = null;
@@ -518,40 +563,67 @@ function applyLanguage(lang) {
   updateFeaturedPlayLabel();
 }
 
-/* ---------- Render TikTok Highlights (mounts iframes once) ---------- */
+/* ---------- Render TikTok Highlights (6 initial + lazy Show All toggle) ---------- */
+const TIKTOK_INITIAL_COUNT = 6;
+
+function createTikTokCardHTML(item, idx) {
+  return `
+    <article class="tiktok-card" data-tiktok-idx="${idx}">
+      <div class="tiktok-embed-wrap">
+        <iframe
+          class="tiktok-iframe"
+          src="https://www.tiktok.com/player/v1/${item.id}?embed_from=oembed&music_info=1&description=1&autoplay=0"
+          title="${item.label[currentLang]}"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          loading="lazy"
+        ></iframe>
+      </div>
+      <div class="tiktok-card-footer">
+        <span class="tiktok-label">${item.label[currentLang]}</span>
+        <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="tiktok-open-link">${t('tiktok.watch')}</a>
+      </div>
+    </article>
+  `;
+}
+
+function updateTikTokToggleUI() {
+  const wrap = document.getElementById('tiktok-more-wrap');
+  const btn = document.getElementById('tiktok-toggle-btn');
+  const total = SITE_CONFIG.tiktoks?.length || 0;
+  if (!wrap || !btn) return;
+  if (total <= TIKTOK_INITIAL_COUNT) {
+    wrap.hidden = true;
+    return;
+  }
+  wrap.hidden = false;
+  btn.textContent = showAllTikToks
+    ? t('tiktok.showLess')
+    : t('tiktok.showMore').replace('{n}', String(total));
+}
+
 function renderTikToks() {
   const grid = document.getElementById('tiktok-grid');
   if (!grid || !SITE_CONFIG.tiktoks?.length) return;
 
-  if (!grid.hasChildNodes() || !grid.querySelector('.tiktok-card')) {
-    grid.innerHTML = SITE_CONFIG.tiktoks
-      .map(
-        (item, idx) => `
-          <article class="tiktok-card" data-tiktok-idx="${idx}">
-            <div class="tiktok-embed-wrap">
-              <iframe
-                class="tiktok-iframe"
-                src="https://www.tiktok.com/player/v1/${item.id}?embed_from=oembed&music_info=1&description=1&autoplay=0"
-                title="${item.label[currentLang]}"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share"
-                allowfullscreen
-                loading="lazy"
-              ></iframe>
-            </div>
-            <div class="tiktok-card-footer">
-              <span class="tiktok-label">${item.label[currentLang]}</span>
-              <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="tiktok-open-link">${t('tiktok.watch')}</a>
-            </div>
-          </article>
-        `
-      )
+  const targetCount = showAllTikToks
+    ? SITE_CONFIG.tiktoks.length
+    : Math.min(TIKTOK_INITIAL_COUNT, SITE_CONFIG.tiktoks.length);
+
+  // Lazily append any cards not mounted yet (never reloads existing iframes)
+  const existingCount = grid.querySelectorAll('.tiktok-card').length;
+  if (existingCount < targetCount) {
+    const newHTML = SITE_CONFIG.tiktoks
+      .slice(existingCount, targetCount)
+      .map((item, offset) => createTikTokCardHTML(item, existingCount + offset))
       .join('');
-    return;
+    grid.insertAdjacentHTML('beforeend', newHTML);
   }
 
-  // Update only localized labels when switching AR/EN so iframes never reload
+  // Toggle visibility & update localized text cleanly
   grid.querySelectorAll('.tiktok-card').forEach((card) => {
     const idx = Number(card.getAttribute('data-tiktok-idx'));
+    card.hidden = idx >= targetCount;
     const item = SITE_CONFIG.tiktoks[idx];
     if (!item) return;
     const label = card.querySelector('.tiktok-label');
@@ -561,6 +633,8 @@ function renderTikToks() {
     if (link) link.textContent = t('tiktok.watch');
     if (iframe) iframe.title = item.label[currentLang];
   });
+
+  updateTikTokToggleUI();
 }
 
 function updateFeaturedPlayLabel() {
@@ -1010,6 +1084,12 @@ document.addEventListener('DOMContentLoaded', () => {
         open();
       }
     });
+  });
+
+  // TikTok Show All (14) / Show Less toggle
+  document.getElementById('tiktok-toggle-btn')?.addEventListener('click', () => {
+    showAllTikToks = !showAllTikToks;
+    renderTikToks();
   });
 
   // Song language filters
