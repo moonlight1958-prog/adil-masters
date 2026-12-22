@@ -64,6 +64,46 @@ const SITE_CONFIG = {
       meta: { ar: 'أغنية عربية · 284 مشاهدة', en: 'Arabic Cover · 284 views' },
     },
     {
+      id: 12,
+      lang: 'ar',
+      youtubeId: 'RSx5k5_Y9xE',
+      youtubeUrl: 'https://www.youtube.com/watch?v=RSx5k5_Y9xE',
+      art: 'https://i.ytimg.com/vi/RSx5k5_Y9xE/hqdefault.jpg',
+      durationLabel: '',
+      title: { ar: 'Yamsafer (Cover) يا مسافر تعال هنا', en: 'Yamsafer (Cover) — يا مسافر تعال هنا' },
+      meta: { ar: 'أغنية عربية · 21 مشاهدة', en: 'Arabic Cover · 21 views' },
+    },
+    {
+      id: 13,
+      lang: 'en',
+      youtubeId: 'YlCdmK0_m6A',
+      youtubeUrl: 'https://www.youtube.com/watch?v=YlCdmK0_m6A',
+      art: 'https://i.ytimg.com/vi/YlCdmK0_m6A/hqdefault.jpg',
+      durationLabel: '',
+      title: { ar: "Who'll Stop The Rain", en: "Who'll Stop The Rain" },
+      meta: { ar: 'أغنية إنكليزية · 489 مشاهدة', en: 'English Cover · 489 views' },
+    },
+    {
+      id: 14,
+      lang: 'en',
+      youtubeId: 'ySw_wiCvWPk',
+      youtubeUrl: 'https://www.youtube.com/watch?v=ySw_wiCvWPk',
+      art: 'https://i.ytimg.com/vi/ySw_wiCvWPk/hqdefault.jpg',
+      durationLabel: '3:37',
+      title: { ar: 'Feelings', en: 'Feelings' },
+      meta: { ar: 'أغنية إنكليزية · 340 مشاهدة', en: 'English Cover · 340 views' },
+    },
+    {
+      id: 15,
+      lang: 'en',
+      youtubeId: 'eQpdbWnKWCw',
+      youtubeUrl: 'https://www.youtube.com/watch?v=eQpdbWnKWCw',
+      art: 'https://i.ytimg.com/vi/eQpdbWnKWCw/hqdefault.jpg',
+      durationLabel: '3:43',
+      title: { ar: 'Venus', en: 'Venus' },
+      meta: { ar: 'أغنية إنكليزية · 305 مشاهدة', en: 'English Cover · 305 views' },
+    },
+    {
       id: 5,
       lang: 'en',
       youtubeId: 'H5apUzO-QgQ',
@@ -491,7 +531,7 @@ function renderTracks(filter = currentSongFilter) {
           </div>
           <div class="track-right">
             <span class="track-lang-badge">${langBadge}</span>
-            <span class="track-duration">${track.durationLabel}</span>
+            ${track.durationLabel ? `<span class="track-duration">${track.durationLabel}</span>` : ''}
           </div>
         </article>
       `;
