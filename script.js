@@ -290,6 +290,56 @@ const SITE_CONFIG = {
       url: 'https://www.tiktok.com/@adil_masters1/video/7435261684060605739',
       label: { ar: 'مختارات TikTok · 14', en: 'TikTok Highlight · 14' },
     },
+    {
+      id: '7432660818174545198',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7432660818174545198',
+      label: { ar: 'مختارات TikTok · 15', en: 'TikTok Highlight · 15' },
+    },
+    {
+      id: '7429658251496672554',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7429658251496672554',
+      label: { ar: 'مختارات TikTok · 16', en: 'TikTok Highlight · 16' },
+    },
+    {
+      id: '7429638114932608302',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7429638114932608302',
+      label: { ar: 'مختارات TikTok · 17', en: 'TikTok Highlight · 17' },
+    },
+    {
+      id: '7418133354630925610',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7418133354630925610',
+      label: { ar: 'مختارات TikTok · 18', en: 'TikTok Highlight · 18' },
+    },
+    {
+      id: '7418126303485906218',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7418126303485906218',
+      label: { ar: 'مختارات TikTok · 19', en: 'TikTok Highlight · 19' },
+    },
+    {
+      id: '7409017449527414062',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7409017449527414062',
+      label: { ar: 'مختارات TikTok · 20', en: 'TikTok Highlight · 20' },
+    },
+    {
+      id: '7383683920983870751',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7383683920983870751',
+      label: { ar: 'مختارات TikTok · 21', en: 'TikTok Highlight · 21' },
+    },
+    {
+      id: '7361650064764194090',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7361650064764194090',
+      label: { ar: 'مختارات TikTok · 22', en: 'TikTok Highlight · 22' },
+    },
+    {
+      id: '7361640913099115822',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7361640913099115822',
+      label: { ar: 'مختارات TikTok · 23', en: 'TikTok Highlight · 23' },
+    },
+    {
+      id: '7272880347346439455',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7272880347346439455',
+      label: { ar: 'مختارات TikTok · 24', en: 'TikTok Highlight · 24' },
+    },
   ],
   // Add confirmed live concerts here anytime
   events: [],
@@ -1086,7 +1136,7 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // TikTok Show All (14) / Show Less toggle
+  // TikTok Show All / Show Less toggle
   document.getElementById('tiktok-toggle-btn')?.addEventListener('click', () => {
     showAllTikToks = !showAllTikToks;
     renderTikToks();
