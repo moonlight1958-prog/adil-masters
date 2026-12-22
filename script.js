@@ -11,49 +11,170 @@ const SITE_CONFIG = {
     youtube: 'https://www.youtube.com/@AdilKadhimMasters',
     tiktok: 'https://www.tiktok.com/@adil_masters1?_r=1&_t=ZP-9CQjpC9jTFX',
   },
-  // Add your real songs here anytime (title, meta, durationLabel, audioUrl, art)
-  tracks: [],
+  // Real songs pulled directly from https://www.youtube.com/@AdilKadhimMasters/videos
+  tracks: [
+    {
+      id: 0,
+      lang: 'ar',
+      youtubeId: 'cTkNs7VPEXE',
+      youtubeUrl: 'https://www.youtube.com/watch?v=cTkNs7VPEXE',
+      art: 'https://i.ytimg.com/vi/cTkNs7VPEXE/hqdefault.jpg',
+      durationLabel: '6:02',
+      title: { ar: 'Adil Masters أجيبك للدرب', en: 'Adil Masters — Ajeebak Leldarb' },
+      meta: { ar: 'أغنية عربية · 11K مشاهدة', en: 'Arabic Song · 11K views' },
+    },
+    {
+      id: 1,
+      lang: 'ar',
+      youtubeId: 'sxFmrlfxVuc',
+      youtubeUrl: 'https://www.youtube.com/watch?v=sxFmrlfxVuc',
+      art: 'https://i.ytimg.com/vi/sxFmrlfxVuc/hqdefault.jpg',
+      durationLabel: '3:55',
+      title: { ar: 'اتدللي يابنية - عادل ماسترز', en: 'Etdalali Ya Bunaya — Adil Masters' },
+      meta: { ar: 'أغنية عربية · 386 مشاهدة', en: 'Arabic Song · 386 views' },
+    },
+    {
+      id: 2,
+      lang: 'ar',
+      youtubeId: 'IwDfEVD14Ko',
+      youtubeUrl: 'https://www.youtube.com/watch?v=IwDfEVD14Ko',
+      art: 'https://i.ytimg.com/vi/IwDfEVD14Ko/hqdefault.jpg',
+      durationLabel: '1:39',
+      title: { ar: 'Adil Masters رسالة للولف', en: 'Adil Masters — Risala Lil Welf' },
+      meta: { ar: 'أغنية عربية · 365 مشاهدة', en: 'Arabic Song · 365 views' },
+    },
+    {
+      id: 3,
+      lang: 'ar',
+      youtubeId: 'bOpl3DAZ99I',
+      youtubeUrl: 'https://www.youtube.com/watch?v=bOpl3DAZ99I',
+      art: 'https://i.ytimg.com/vi/bOpl3DAZ99I/hqdefault.jpg',
+      durationLabel: '3:58',
+      title: { ar: 'بضي الگمر سهران - Adil Masters', en: 'Bidi Al-Gamar Sahran — Adil Masters' },
+      meta: { ar: 'أغنية عربية · 289 مشاهدة', en: 'Arabic Song · 289 views' },
+    },
+    {
+      id: 4,
+      lang: 'ar',
+      youtubeId: 'SwYUyCaXZpw',
+      youtubeUrl: 'https://www.youtube.com/watch?v=SwYUyCaXZpw',
+      art: 'https://i.ytimg.com/vi/SwYUyCaXZpw/hqdefault.jpg',
+      durationLabel: '7:30',
+      title: { ar: 'Adil Masters امني ولا تخافين (Cover)', en: 'Adil Masters — Amni W La Tkhafeen (Cover)' },
+      meta: { ar: 'أغنية عربية · 284 مشاهدة', en: 'Arabic Cover · 284 views' },
+    },
+    {
+      id: 5,
+      lang: 'en',
+      youtubeId: 'H5apUzO-QgQ',
+      youtubeUrl: 'https://www.youtube.com/watch?v=H5apUzO-QgQ',
+      art: 'https://i.ytimg.com/vi/H5apUzO-QgQ/hqdefault.jpg',
+      durationLabel: '3:17',
+      title: { ar: 'It’s Now Or Never (Cover)', en: 'It’s Now Or Never — Covered By Adil Masters' },
+      meta: { ar: 'أغنية إنكليزية · 255 مشاهدة', en: 'English Cover · 255 views' },
+    },
+    {
+      id: 6,
+      lang: 'en',
+      youtubeId: 'uShZPWiC82M',
+      youtubeUrl: 'https://www.youtube.com/watch?v=uShZPWiC82M',
+      art: 'https://i.ytimg.com/vi/uShZPWiC82M/hqdefault.jpg',
+      durationLabel: '2:23',
+      title: { ar: 'Bad Moon Rising (Cover)', en: 'Bad Moon Rising (Cover) — Adil Masters' },
+      meta: { ar: 'أغنية إنكليزية · 235 مشاهدة', en: 'English Cover · 235 views' },
+    },
+    {
+      id: 7,
+      lang: 'en',
+      youtubeId: 'xjUyofPpi5Q',
+      youtubeUrl: 'https://www.youtube.com/watch?v=xjUyofPpi5Q',
+      art: 'https://i.ytimg.com/vi/xjUyofPpi5Q/hqdefault.jpg',
+      durationLabel: '2:22',
+      title: { ar: 'Nights in White Satin (Cover)', en: 'Nights in White Satin — Cover' },
+      meta: { ar: 'أغنية إنكليزية · 208 مشاهدة', en: 'English Cover · 208 views' },
+    },
+    {
+      id: 8,
+      lang: 'en',
+      youtubeId: 'zN-noOhhaJw',
+      youtubeUrl: 'https://www.youtube.com/watch?v=zN-noOhhaJw',
+      art: 'https://i.ytimg.com/vi/zN-noOhhaJw/hqdefault.jpg',
+      durationLabel: '2:19',
+      title: { ar: 'Sailing (Cover)', en: 'Sailing (Cover) — Adil Masters' },
+      meta: { ar: 'أغنية إنكليزية · 151 مشاهدة', en: 'English Cover · 151 views' },
+    },
+    {
+      id: 9,
+      lang: 'en',
+      youtubeId: 'nPJS9qEnn0I',
+      youtubeUrl: 'https://www.youtube.com/watch?v=nPJS9qEnn0I',
+      art: 'https://i.ytimg.com/vi/nPJS9qEnn0I/hqdefault.jpg',
+      durationLabel: '2:57',
+      title: { ar: 'I’m Sorry - John Denver (Cover)', en: 'I’m Sorry — John Denver (Cover)' },
+      meta: { ar: 'أغنية إنكليزية · 146 مشاهدة', en: 'English Cover · 146 views' },
+    },
+    {
+      id: 10,
+      lang: 'en',
+      youtubeId: 'MCXknsOXdKQ',
+      youtubeUrl: 'https://www.youtube.com/watch?v=MCXknsOXdKQ',
+      art: 'https://i.ytimg.com/vi/MCXknsOXdKQ/hqdefault.jpg',
+      durationLabel: '1:50',
+      title: { ar: "Annie's Song - John Denver (Cover)", en: "Annie's Song — John Denver (Cover)" },
+      meta: { ar: 'أغنية إنكليزية · 129 مشاهدة', en: 'English Cover · 129 views' },
+    },
+    {
+      id: 11,
+      lang: 'en',
+      youtubeId: '2Uj_FKHD9VU',
+      youtubeUrl: 'https://www.youtube.com/watch?v=2Uj_FKHD9VU',
+      art: 'https://i.ytimg.com/vi/2Uj_FKHD9VU/hqdefault.jpg',
+      durationLabel: '2:12',
+      title: { ar: 'Tear Drops (Cover)', en: 'Tear Drops (Cover) — Adil Masters' },
+      meta: { ar: 'أغنية إنكليزية · 110 مشاهدة', en: 'English Cover · 110 views' },
+    },
+  ],
   videos: [
     {
       id: 0,
-      youtubeId: '', // Paste YouTube video ID (e.g. "dQw4w9WgXcQ") when ready
-      youtubeUrl: 'https://www.youtube.com/@AdilKadhimMasters',
-      thumb: 'assets/concert-stage.jpg',
+      youtubeId: 'cTkNs7VPEXE',
+      youtubeUrl: 'https://www.youtube.com/watch?v=cTkNs7VPEXE',
+      thumb: 'https://i.ytimg.com/vi/cTkNs7VPEXE/hqdefault.jpg',
       title: {
-        ar: 'عادل ماسترز — عروض حية على المسرح',
-        en: 'ADIL MASTERS — Live Stage Performances',
+        ar: 'Adil Masters — أجيبك للدرب',
+        en: 'Adil Masters — Ajeebak Leldarb',
       },
       meta: {
-        ar: 'قناة يوتيوب الرسمية · @AdilKadhimMasters',
-        en: 'Official YouTube Channel · @AdilKadhimMasters',
+        ar: '11K مشاهدة · @AdilKadhimMasters',
+        en: '11K views · @AdilKadhimMasters',
       },
     },
     {
       id: 1,
-      youtubeId: '',
-      youtubeUrl: 'https://www.youtube.com/@AdilKadhimMasters',
-      thumb: 'assets/about-studio.jpg',
+      youtubeId: 'H5apUzO-QgQ',
+      youtubeUrl: 'https://www.youtube.com/watch?v=H5apUzO-QgQ',
+      thumb: 'https://i.ytimg.com/vi/H5apUzO-QgQ/hqdefault.jpg',
       title: {
-        ar: 'جلسة الاستوديو — أورك وكيتار',
-        en: 'Studio Session — Keyboard & Guitar',
+        ar: 'It’s Now Or Never (Cover)',
+        en: 'It’s Now Or Never — Covered By Adil Masters',
       },
       meta: {
-        ar: 'قناة يوتيوب الرسمية · @AdilKadhimMasters',
-        en: 'Official YouTube Channel · @AdilKadhimMasters',
+        ar: '255 مشاهدة · @AdilKadhimMasters',
+        en: '255 views · @AdilKadhimMasters',
       },
     },
     {
       id: 2,
-      youtubeId: '',
-      youtubeUrl: 'https://www.youtube.com/@AdilKadhimMasters',
-      thumb: 'assets/album-2.jpg',
+      youtubeId: 'sxFmrlfxVuc',
+      youtubeUrl: 'https://www.youtube.com/watch?v=sxFmrlfxVuc',
+      thumb: 'https://i.ytimg.com/vi/sxFmrlfxVuc/hqdefault.jpg',
       title: {
-        ar: 'مختارات من قناة يوتيوب الرسمية',
-        en: 'Featured on Official YouTube',
+        ar: 'اتدللي يابنية — عادل ماسترز',
+        en: 'Etdalali Ya Bunaya — Adil Masters',
       },
       meta: {
-        ar: 'قناة يوتيوب الرسمية · @AdilKadhimMasters',
-        en: 'Official YouTube Channel · @AdilKadhimMasters',
+        ar: '386 مشاهدة · @AdilKadhimMasters',
+        en: '386 views · @AdilKadhimMasters',
       },
     },
   ],
@@ -93,23 +214,27 @@ const I18N = {
     'about.role': 'عازف اورك وكيتار ومغني',
     'music.eyebrow': 'الموسيقى الرسمية',
     'music.title': 'الموسيقى والأغاني',
-    'music.note': 'استمع إلى أحدث التسجيلات والأداء الحي عبر قناة يوتيوب الرسمية وحساب تيك توك.',
+    'music.note': 'اختر أي أغنية للمشاهدة والاستماع مباشرة عبر مشغّل يوتيوب الرسمي داخل الموقع.',
     'music.featuredTag': 'أورك · كيتار · غناء',
     'music.cardTitle': 'أغاني عربية وإنكليزية بأداء حي',
     'music.cardMeta': 'عادل ماسترز',
-    'music.featuredDesc': 'استمتع بالأداء المباشر والعزف على الأورغ والكيتار عبر قناة يوتيوب الرسمية @AdilKadhimMasters ومتابعة أحدث المقاطع على تيك توك.',
-    'music.listenYoutube': 'استمع على YouTube',
+    'music.featuredDesc': 'مجموعة مختارة من أغانيك العربية والإنكليزية مباشرة من قناة @AdilKadhimMasters الرسمية على يوتيوب — اضغط على أي أغنية أدناه لتشغيلها فوراً.',
+    'music.listenYoutube': 'القناة على YouTube',
     'music.followTiktok': 'تابع على TikTok',
+    'music.filterAll': 'الكل',
+    'music.filterAr': 'أغاني عربية',
+    'music.filterEn': 'English',
+    'music.countLabel': '{n} أغنية',
     'videos.eyebrow': 'يوتيوب الرسمي · @AdilKadhimMasters',
     'videos.title': 'الفيديو كليبات والعروض',
     'videos.viewAll': 'زيارة قناة @AdilKadhimMasters',
-    'videos.v0.badge': 'عرض مباشر',
-    'videos.v0.title': 'عادل ماسترز — عروض حية على المسرح',
-    'videos.v0.meta': 'قناة يوتيوب الرسمية · @AdilKadhimMasters',
-    'videos.v1.title': 'جلسة الاستوديو — أورك وكيتار',
-    'videos.v1.meta': 'قناة يوتيوب الرسمية · @AdilKadhimMasters',
-    'videos.v2.title': 'مختارات من قناة يوتيوب الرسمية',
-    'videos.v2.meta': 'قناة يوتيوب الرسمية · @AdilKadhimMasters',
+    'videos.v0.badge': 'الأكثر مشاهدة',
+    'videos.v0.title': 'Adil Masters — أجيبك للدرب',
+    'videos.v0.meta': '11K مشاهدة · @AdilKadhimMasters',
+    'videos.v1.title': 'It’s Now Or Never (Cover)',
+    'videos.v1.meta': '255 مشاهدة · @AdilKadhimMasters',
+    'videos.v2.title': 'اتدللي يابنية — عادل ماسترز',
+    'videos.v2.meta': '386 مشاهدة · @AdilKadhimMasters',
     'events.eyebrow': 'الجولة المباشرة',
     'events.title': 'الحفلات والفعاليات الحية',
     'events.filterAll': 'الكل',
@@ -183,23 +308,27 @@ const I18N = {
     'about.role': 'Musician, Keyboard, Guitar & Singer',
     'music.eyebrow': 'Official Music',
     'music.title': 'Music & Songs',
-    'music.note': 'Listen to the latest recordings and live performances on YouTube and TikTok.',
+    'music.note': 'Select any song below to watch and listen directly in the embedded YouTube player.',
     'music.featuredTag': 'Keyboard · Guitar · Vocals',
     'music.cardTitle': 'Arabic & English Live Music',
     'music.cardMeta': 'ADIL MASTERS',
-    'music.featuredDesc': 'Enjoy live keyboard, guitar, and vocal performances on the official YouTube channel @AdilKadhimMasters and latest clips on TikTok.',
-    'music.listenYoutube': 'Listen on YouTube',
+    'music.featuredDesc': 'Selected Arabic and English performances straight from @AdilKadhimMasters on YouTube — click any song below to play immediately.',
+    'music.listenYoutube': 'YouTube Channel',
     'music.followTiktok': 'Follow on TikTok',
+    'music.filterAll': 'All',
+    'music.filterAr': 'Arabic Songs',
+    'music.filterEn': 'English',
+    'music.countLabel': '{n} songs',
     'videos.eyebrow': 'Official YouTube · @AdilKadhimMasters',
     'videos.title': 'Music Videos & Live Films',
     'videos.viewAll': 'Visit @AdilKadhimMasters',
-    'videos.v0.badge': 'Live Film',
-    'videos.v0.title': 'ADIL MASTERS — Live Stage Performances',
-    'videos.v0.meta': 'Official YouTube Channel · @AdilKadhimMasters',
-    'videos.v1.title': 'Studio Session — Keyboard & Guitar',
-    'videos.v1.meta': 'Official YouTube Channel · @AdilKadhimMasters',
-    'videos.v2.title': 'Featured on Official YouTube',
-    'videos.v2.meta': 'Official YouTube Channel · @AdilKadhimMasters',
+    'videos.v0.badge': 'Most Viewed',
+    'videos.v0.title': 'Adil Masters — Ajeebak Leldarb',
+    'videos.v0.meta': '11K views · @AdilKadhimMasters',
+    'videos.v1.title': 'It’s Now Or Never — Covered By Adil Masters',
+    'videos.v1.meta': '255 views · @AdilKadhimMasters',
+    'videos.v2.title': 'Etdalali Ya Bunaya — Adil Masters',
+    'videos.v2.meta': '386 views · @AdilKadhimMasters',
     'events.eyebrow': 'Live Tour',
     'events.title': 'Live Concert Events',
     'events.filterAll': 'All',
@@ -247,6 +376,7 @@ const I18N = {
 /* ---------- Application State ---------- */
 let currentLang = 'ar';
 let currentEventFilter = 'all';
+let currentSongFilter = 'all';
 let currentTrackIndex = 0;
 let isPlaying = false;
 let playbackTimer = null;
@@ -311,32 +441,47 @@ function updateFeaturedPlayLabel() {
     isPlaying && currentTrackIndex === 0 ? t('music.pausePreview') : t('music.playPreview');
 }
 
-/* ---------- Render Discography Tracks ---------- */
-function renderTracks() {
+/* ---------- Render YouTube Songs Grid ---------- */
+function renderTracks(filter = currentSongFilter) {
+  currentSongFilter = filter;
   const container = document.getElementById('tracks-list');
+  const header = document.getElementById('tracks-header');
+  const countEl = document.getElementById('tracks-count');
   if (!container) return;
 
   if (!SITE_CONFIG.tracks.length) {
     container.innerHTML = '';
     container.hidden = true;
+    if (header) header.hidden = true;
     return;
   }
 
+  const filtered = SITE_CONFIG.tracks.filter(
+    (track) => filter === 'all' || track.lang === filter
+  );
+
+  if (header) header.hidden = false;
+  if (countEl) {
+    countEl.textContent = t('music.countLabel').replace('{n}', String(filtered.length));
+  }
+
   container.hidden = false;
-  container.innerHTML = SITE_CONFIG.tracks
-    .map((track, idx) => {
-      const active = isPlaying && currentTrackIndex === idx;
+  container.innerHTML = filtered
+    .map((track) => {
+      const isYt = Boolean(track.youtubeId);
+      const langBadge =
+        track.lang === 'ar'
+          ? currentLang === 'ar'
+            ? 'عربي'
+            : 'AR'
+          : 'EN';
       return `
-        <article class="track-card ${active ? 'playing' : ''}" data-play-track="${idx}" tabindex="0" role="button" aria-label="${track.title[currentLang]}">
-          <div class="track-thumb-wrap">
-            <img src="${track.art}" alt="${track.title[currentLang]}" class="track-thumb" />
+        <article class="track-card ${isYt ? 'track-card-yt' : ''}" data-track-id="${track.id}" tabindex="0" role="button" aria-label="${track.title[currentLang]}">
+          <div class="track-thumb-wrap ${isYt ? 'track-thumb-wrap-yt' : ''}">
+            <img src="${track.art}" alt="${track.title[currentLang]}" class="track-thumb" loading="lazy" />
             <div class="track-num-bar" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                ${
-                  active
-                    ? '<path d="M6 5h4v14H6zm8 0h4v14h-4z"/>'
-                    : '<path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14Z"/>'
-                }
+                <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14Z"/>
               </svg>
             </div>
           </div>
@@ -345,7 +490,7 @@ function renderTracks() {
             <p class="track-meta">${track.meta[currentLang]}</p>
           </div>
           <div class="track-right">
-            <div class="track-eq" aria-hidden="true"><span></span><span></span><span></span></div>
+            <span class="track-lang-badge">${langBadge}</span>
             <span class="track-duration">${track.durationLabel}</span>
           </div>
         </article>
@@ -353,15 +498,28 @@ function renderTracks() {
     })
     .join('');
 
-  container.querySelectorAll('[data-play-track]').forEach((card) => {
-    card.addEventListener('click', () => {
-      const idx = Number(card.getAttribute('data-play-track'));
-      handleTrackTrigger(idx);
-    });
+  container.querySelectorAll('[data-track-id]').forEach((card) => {
+    const launch = () => {
+      const id = Number(card.getAttribute('data-track-id'));
+      const track = SITE_CONFIG.tracks.find((item) => item.id === id);
+      if (!track) return;
+      if (track.youtubeId) {
+        openVideoModal({
+          youtubeId: track.youtubeId,
+          youtubeUrl: track.youtubeUrl,
+          thumb: track.art,
+          title: track.title,
+          meta: track.meta,
+        });
+      } else {
+        handleTrackTrigger(id);
+      }
+    };
+    card.addEventListener('click', launch);
     card.addEventListener('keydown', (e) => {
       if (e.key === 'Enter' || e.key === ' ') {
         e.preventDefault();
-        handleTrackTrigger(Number(card.getAttribute('data-play-track')));
+        launch();
       }
     });
   });
@@ -527,7 +685,7 @@ function handleTrackTrigger(index) {
 
 function updatePlayerUI() {
   const track = SITE_CONFIG.tracks[currentTrackIndex];
-  if (!track) return;
+  if (!track || !track.previewSeconds) return;
   const player = document.getElementById('audio-player');
   const art = document.getElementById('player-art');
   const title = document.getElementById('player-title');
@@ -542,7 +700,7 @@ function updatePlayerUI() {
 
 function updateProgressUI() {
   const track = SITE_CONFIG.tracks[currentTrackIndex];
-  if (!track) return;
+  if (!track || !track.previewSeconds) return;
   const cur = document.getElementById('player-current');
   const fill = document.getElementById('player-progress-fill');
   if (cur) cur.textContent = formatTime(elapsedSeconds);
@@ -552,15 +710,36 @@ function updateProgressUI() {
 /* ---------- Modals ---------- */
 function openVideoModal(video) {
   const modal = document.getElementById('video-modal');
+  const iframe = document.getElementById('video-modal-iframe');
   const img = document.getElementById('video-modal-img');
+  const overlay = document.getElementById('video-stage-overlay');
   const title = document.getElementById('video-modal-title');
   const meta = document.getElementById('video-modal-meta');
   const ytBtn = document.getElementById('video-modal-yt-btn');
+  const ytBtnOverlay = document.getElementById('video-modal-yt-btn-overlay');
 
-  if (img) img.src = video.thumb;
+  const ytUrl = video.youtubeUrl || SITE_CONFIG.socials.youtube;
   if (title) title.textContent = video.title[currentLang];
   if (meta) meta.textContent = video.meta[currentLang];
-  if (ytBtn) ytBtn.href = video.youtubeUrl || SITE_CONFIG.socials.youtube;
+  if (ytBtn) ytBtn.href = ytUrl;
+  if (ytBtnOverlay) ytBtnOverlay.href = ytUrl;
+
+  if (video.youtubeId && iframe) {
+    iframe.src = `https://www.youtube-nocookie.com/embed/${video.youtubeId}?autoplay=1&rel=0`;
+    iframe.hidden = false;
+    if (img) img.hidden = true;
+    if (overlay) overlay.hidden = true;
+  } else {
+    if (iframe) {
+      iframe.src = '';
+      iframe.hidden = true;
+    }
+    if (img) {
+      img.src = video.thumb;
+      img.hidden = false;
+    }
+    if (overlay) overlay.hidden = false;
+  }
 
   modal?.classList.add('open');
   modal?.setAttribute('aria-hidden', 'false');
@@ -586,6 +765,8 @@ function openEventModal(ev) {
 }
 
 function closeAllModals() {
+  const iframe = document.getElementById('video-modal-iframe');
+  if (iframe) iframe.src = '';
   document.querySelectorAll('.modal-backdrop.open').forEach((m) => {
     m.classList.remove('open');
     m.setAttribute('aria-hidden', 'true');
@@ -631,7 +812,6 @@ document.addEventListener('DOMContentLoaded', () => {
   // Hero listen button
   document.getElementById('hero-listen-btn')?.addEventListener('click', () => {
     document.getElementById('music')?.scrollIntoView({ behavior: 'smooth' });
-    if (SITE_CONFIG.tracks.length) handleTrackTrigger(0);
   });
 
   // Featured release play buttons
@@ -703,10 +883,23 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // Event filters
-  document.querySelectorAll('.filter-pill').forEach((pill) => {
+  // Song language filters
+  document.querySelectorAll('#tracks-filters [data-song-filter]').forEach((pill) => {
     pill.addEventListener('click', () => {
-      document.querySelectorAll('.filter-pill').forEach((p) => {
+      document.querySelectorAll('#tracks-filters [data-song-filter]').forEach((p) => {
+        p.classList.remove('active');
+        p.setAttribute('aria-selected', 'false');
+      });
+      pill.classList.add('active');
+      pill.setAttribute('aria-selected', 'true');
+      renderTracks(pill.getAttribute('data-song-filter'));
+    });
+  });
+
+  // Event filters
+  document.querySelectorAll('#events-filters .filter-pill').forEach((pill) => {
+    pill.addEventListener('click', () => {
+      document.querySelectorAll('#events-filters .filter-pill').forEach((p) => {
         p.classList.remove('active');
         p.setAttribute('aria-selected', 'false');
       });
