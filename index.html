@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>عادل ماسترز | ADIL MASTERS — الموقع الرسمي</title>
+  <meta
+    name="description"
+    content="الموقع الرسمي للفنان عادل ماسترز ADIL MASTERS — فنان مغترب، عازف اورك وكيتار ومغني أغاني عربية وإنكليزية. Musician, Keyboard, Guitar player and Singer."
+  />
+  <meta property="og:title" content="عادل ماسترز | ADIL MASTERS" />
+  <meta property="og:description" content="Official luxury music website for artist ADIL MASTERS." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#080809" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' fill='%23080809'/%3E%3Crect x='20' y='4' width='22.6' height='22.6' transform='rotate(45 20 4)' fill='none' stroke='%23c9a24b' stroke-width='2'/%3E%3Cpath d='M13.5 25.5L20 12L26.5 25.5M16 21.5H24' fill='none' stroke='%23e6cb80' stroke-width='2'/%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts: Luxury Arabic (Amiri + IBM Plex Sans Arabic) & English (Cormorant Garamond + Plus Jakarta Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="has-player-hidden">
+  <!-- Subtle atmospheric grain overlay for luxury print warmth -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- ========== HEADER & NAVIGATION ========== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" id="brand-logo" aria-label="ADIL MASTERS Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="20" y="2.5" width="24.7" height="24.7" transform="rotate(45 20 2.5)" stroke="currentColor" stroke-width="1.2"/>
+            <path d="M13 26L20 11L27 26M15.8 21.2H24.2" stroke="currentColor" stroke-width="1.35" stroke-linecap="square"/>
+            <circle cx="20" cy="29.5" r="1.4" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong class="brand-primary" data-i18n="brand.primary">عادل ماسترز</strong>
+          <small class="brand-secondary" data-i18n="brand.secondary">ADIL MASTERS</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active" data-i18n="nav.home">الرئيسية</a>
+        <a href="#about" class="nav-link" data-i18n="nav.about">عن الفنان</a>
+        <a href="#music" class="nav-link" data-i18n="nav.music">الموسيقى</a>
+        <a href="#videos" class="nav-link" data-i18n="nav.videos">الفيديو</a>
+        <a href="#events" class="nav-link" data-i18n="nav.events">الحفلات</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">تواصل وحجز</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" id="lang-ar" data-lang="ar">عربي</button>
+          <span class="lang-divider" aria-hidden="true">|</span>
+          <button type="button" class="lang-btn" id="lang-en" data-lang="en">EN</button>
+        </div>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#home" class="mobile-nav-link" data-i18n="nav.home">الرئيسية</a>
+      <a href="#about" class="mobile-nav-link" data-i18n="nav.about">عن الفنان</a>
+      <a href="#music" class="mobile-nav-link" data-i18n="nav.music">الموسيقى</a>
+      <a href="#videos" class="mobile-nav-link" data-i18n="nav.videos">الفيديو</a>
+      <a href="#events" class="mobile-nav-link" data-i18n="nav.events">الحفلات</a>
+      <a href="#contact" class="mobile-nav-link" data-i18n="nav.contact">تواصل وحجز</a>
+    </nav>
+    <div class="mobile-drawer-socials">
+      <a href="https://www.facebook.com/share/1HExfTvoAi/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a>
+      <a href="https://www.youtube.com/@AdilKadhimMasters" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YouTube</a>
+      <a href="https://www.tiktok.com/@adil_masters1?_r=1&_t=ZP-9CQjpC9jTFX" target="_blank" rel="noopener noreferrer" aria-label="TikTok">TikTok</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ========== 1. HERO SECTION ========== -->
+    <section class="hero" id="home">
+      <div class="hero-ambient" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <p class="eyebrow" data-i18n="hero.eyebrow">الموقع الرسمي للفنان</p>
+          <h1 class="hero-title" data-i18n="hero.title">عادل ماسترز</h1>
+          <p class="hero-subtitle-en" data-i18n="hero.subtitleName">ADIL MASTERS</p>
+          <div class="gold-rule"></div>
+          <p class="hero-lead" data-i18n="hero.lead">
+            فنان مغترب عازف اورك وكيتار ومغني اغاني عربية وإنكليزية. تجربة موسيقية تجمع بين أصالة اللحن العربي وأناقة الأداء العالمي المباشر.
+          </p>
+
+          <div class="hero-ctas">
+            <button type="button" class="btn btn-gold" id="hero-listen-btn">
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14Z"/>
+              </svg>
+              <span data-i18n="hero.ctaListen">استكشف الموسيقى</span>
+            </button>
+            <a href="#contact" class="btn btn-outline" id="hero-book-btn" data-i18n="hero.ctaBook">
+              احجز لحفلتك
+            </a>
+          </div>
+
+          <div class="hero-socials" aria-label="Social links">
+            <span class="socials-label" data-i18n="hero.follow">تابع عادل</span>
+            <span class="socials-line" aria-hidden="true"></span>
+            <a href="https://www.facebook.com/share/1HExfTvoAi/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="social-icon-btn" id="hero-fb-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V4.9c-.8-.1-1.6-.2-2.4-.2-2.4 0-4.1 1.5-4.1 4.2V11H7.5v3h2.7v8h3.3Z"/>
+              </svg>
+            </a>
+            <a href="https://www.youtube.com/@AdilKadhimMasters" target="_blank" rel="noopener noreferrer" class="social-icon-btn" id="hero-yt-link" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5a2.7 2.7 0 0 0-1.9 1.9A28.4 28.4 0 0 0 2 12c0 1.6.1 3.2.4 4.8a2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9c.3-1.6.4-3.2.4-4.8s-.1-3.2-.4-4.8ZM10 15.1V8.9l5.2 3.1-5.2 3.1Z"/>
+              </svg>
+            </a>
+            <a href="https://www.tiktok.com/@adil_masters1?_r=1&_t=ZP-9CQjpC9jTFX" target="_blank" rel="noopener noreferrer" class="social-icon-btn" id="hero-tt-link" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.29 0 .58.04.86.12V9.4a6.33 6.33 0 0 0-.86-.06A6.34 6.34 0 0 0 3.14 15.7a6.34 6.34 0 0 0 10.82 4.48 6.31 6.31 0 0 0 1.86-4.48V8.74a8.27 8.27 0 0 0 4.84 1.56V6.86a4.83 4.83 0 0 1-1.07-.17Z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media reveal reveal-delay">
+          <div class="portrait-frame">
+            <span class="frame-corner corner-tl" aria-hidden="true"></span>
+            <span class="frame-corner corner-tr" aria-hidden="true"></span>
+            <span class="frame-corner corner-bl" aria-hidden="true"></span>
+            <span class="frame-corner corner-br" aria-hidden="true"></span>
+            <div class="portrait-inner">
+              <img
+                src="assets/hero-adil.jpg"
+                alt="عادل ماسترز يعزف الأورغ ويغني | ADIL MASTERS singing and playing keyboard"
+                class="hero-portrait-img"
+              />
+              <div class="portrait-vignette" aria-hidden="true"></div>
+            </div>
+            <div class="portrait-caption">
+              <span class="caption-index">01</span>
+              <span data-i18n="hero.photoCaption">عادل ماسترز · 2026</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About">
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- ========== 2. ABOUT THE ARTIST ========== -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="studio-frame">
+            <img
+              src="assets/about-adil.jpg"
+              alt="عادل ماسترز في الاستوديو يعزف الأورغ ويغني | ADIL MASTERS Studio Session"
+              class="studio-img"
+            />
+          </div>
+        </div>
+
+        <div class="about-content reveal reveal-delay">
+          <p class="eyebrow" data-i18n="about.eyebrow">السيرة الذاتية</p>
+          <h2 class="section-title" data-i18n="about.title">عازف اورك وكيتار ومغني عربي وإنكليزي</h2>
+          <div class="gold-rule"></div>
+
+          <p class="body-copy" data-i18n="about.p1">
+            عادل ماسترز فنان مغترب، عازف أورغ (اورك) وكيتار ومغني أغاني عربية وإنكليزية. يقدم عروضاً حية تمزج بين دفء الإحساس الشرقي والروح الموسيقية الغربية في قالب أنيق يناسب المسارح والمهرجانات والمناسبات الخاصة الفاخرة.
+          </p>
+
+          <div class="stats-row">
+            <div class="stat-item">
+              <span class="pillar-title" data-i18n="about.pillar1Title">الأورغ</span>
+              <span class="stat-label" data-i18n="about.pillar1Sub">عزف وتوزيع حي</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="pillar-title" data-i18n="about.pillar2Title">الكيتار</span>
+              <span class="stat-label" data-i18n="about.pillar2Sub">أداء شرقي وغربي</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="pillar-title" data-i18n="about.pillar3Title">الغناء</span>
+              <span class="stat-label" data-i18n="about.pillar3Sub">أغاني عربية وإنكليزية</span>
+            </div>
+          </div>
+
+          <div class="about-signature">
+            <span class="sig-name" data-i18n="about.signature">عادل ماسترز</span>
+            <span class="sig-role" data-i18n="about.role">عازف اورك وكيتار ومغني</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 3. MUSIC & SONGS ========== -->
+    <section class="section music-section" id="music">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow" data-i18n="music.eyebrow">الموسيقى الرسمية</p>
+            <h2 class="section-title" data-i18n="music.title">الموسيقى والأغاني</h2>
+          </div>
+          <p class="section-note" data-i18n="music.note">
+            استمع إلى أحدث التسجيلات والأداء الحي عبر قناة يوتيوب الرسمية وحساب تيك توك.
+          </p>
+        </div>
+
+        <!-- Featured Artist Music Card (no invented songs) -->
+        <div class="featured-release reveal" id="featured-release">
+          <div class="featured-art-wrap">
+            <img src="assets/guitar-adil-sq.jpg" alt="عادل ماسترز يعزف الكيتار | ADIL MASTERS Guitar" class="featured-art" />
+          </div>
+          <div class="featured-info">
+            <span class="featured-tag" data-i18n="music.featuredTag">أورك · كيتار · غناء</span>
+            <h3 class="featured-title" data-i18n="music.cardTitle">أغاني عربية وإنكليزية بأداء حي</h3>
+            <p class="featured-meta"><span data-i18n="music.cardMeta">عادل ماسترز</span> · <span class="ltr-value">@AdilKadhimMasters</span></p>
+            <p class="featured-desc" data-i18n="music.featuredDesc">
+              استمتع بالأداء المباشر والعزف على الأورغ والكيتار عبر قناة يوتيوب الرسمية @AdilKadhimMasters ومتابعة أحدث المقاطع على تيك توك.
+            </p>
+            <div class="featured-actions">
+              <a href="https://www.youtube.com/@AdilKadhimMasters" target="_blank" rel="noopener noreferrer" class="btn btn-gold" id="music-yt-btn">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14Z"/>
+                </svg>
+                <span data-i18n="music.listenYoutube">استمع على YouTube</span>
+              </a>
+              <a href="https://www.tiktok.com/@adil_masters1?_r=1&_t=ZP-9CQjpC9jTFX" target="_blank" rel="noopener noreferrer" class="btn btn-outline" id="music-tt-btn" data-i18n="music.followTiktok">
+                تابع على TikTok
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Track Grid / Discography (shown automatically once real tracks are added) -->
+        <div class="tracks-list reveal" id="tracks-list" hidden></div>
+      </div>
+    </section>
+
+    <!-- ========== 4. YOUTUBE MUSIC VIDEOS ========== -->
+    <section class="section videos-section" id="videos">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow" data-i18n="videos.eyebrow">يوتيوب الرسمي · @AdilKadhimMasters</p>
+            <h2 class="section-title" data-i18n="videos.title">الفيديو كليبات والعروض</h2>
+          </div>
+          <a href="https://www.youtube.com/@AdilKadhimMasters" target="_blank" rel="noopener noreferrer" class="text-link" id="videos-channel-link">
+            <span data-i18n="videos.viewAll">زيارة قناة @AdilKadhimMasters</span>
+            <span class="link-arrow" aria-hidden="true">←</span>
+          </a>
+        </div>
+
+        <div class="videos-layout reveal">
+          <!-- Featured Large Cinema Video -->
+          <article class="video-card video-card-featured" data-video-id="0" tabindex="0" role="button" aria-label="Watch Live Stage Performances">
+            <div class="video-thumb-wrap">
+              <img src="assets/concert-stage.jpg" alt="عادل ماسترز — عروض حية على المسرح" class="video-thumb" />
+              <div class="video-gradient"></div>
+              <span class="video-badge" data-i18n="videos.v0.badge">عرض مباشر</span>
+              <span class="play-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14Z"/></svg>
+              </span>
+            </div>
+            <div class="video-info">
+              <h3 class="video-title" data-i18n="videos.v0.title">عادل ماسترز — عروض حية على المسرح</h3>
+              <p class="video-meta" data-i18n="videos.v0.meta">قناة يوتيوب الرسمية · @AdilKadhimMasters</p>
+            </div>
+          </article>
+
+          <!-- Companion Videos Column -->
+          <div class="videos-side">
+            <article class="video-card" data-video-id="1" tabindex="0" role="button" aria-label="Watch Studio Session Video">
+              <div class="video-thumb-wrap">
+                <img src="assets/about-studio.jpg" alt="جلسة استوديو — أورك وكيتار" class="video-thumb" />
+                <div class="video-gradient"></div>
+                <span class="play-ring play-ring-sm" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14Z"/></svg>
+                </span>
+              </div>
+              <div class="video-info">
+                <h3 class="video-title" data-i18n="videos.v1.title">جلسة الاستوديو — أورك وكيتار</h3>
+                <p class="video-meta" data-i18n="videos.v1.meta">قناة يوتيوب الرسمية · @AdilKadhimMasters</p>
+              </div>
+            </article>
+
+            <article class="video-card" data-video-id="2" tabindex="0" role="button" aria-label="Watch Featured YouTube Videos">
+              <div class="video-thumb-wrap">
+                <img src="assets/album-2.jpg" alt="مختارات من قناة يوتيوب الرسمية" class="video-thumb" />
+                <div class="video-gradient"></div>
+                <span class="play-ring play-ring-sm" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14Z"/></svg>
+                </span>
+              </div>
+              <div class="video-info">
+                <h3 class="video-title" data-i18n="videos.v2.title">مختارات من قناة يوتيوب الرسمية</h3>
+                <p class="video-meta" data-i18n="videos.v2.meta">قناة يوتيوب الرسمية · @AdilKadhimMasters</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 5. LIVE CONCERT EVENTS ========== -->
+    <section class="section events-section" id="events">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow" data-i18n="events.eyebrow">الجولة المباشرة</p>
+            <h2 class="section-title" data-i18n="events.title">الحفلات والفعاليات الحية</h2>
+          </div>
+
+          <div class="filter-pills" id="events-filters" role="tablist" aria-label="Filter events" hidden>
+            <button type="button" class="filter-pill active" data-filter="all" role="tab" aria-selected="true" data-i18n="events.filterAll">الكل</button>
+            <button type="button" class="filter-pill" data-filter="upcoming" role="tab" aria-selected="false" data-i18n="events.filterUpcoming">القادمة</button>
+            <button type="button" class="filter-pill" data-filter="past" role="tab" aria-selected="false" data-i18n="events.filterPast">السابقة</button>
+          </div>
+        </div>
+
+        <div class="events-ledger reveal" id="events-ledger">
+          <!-- Rendered cleanly via JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 6. CONTACT & BOOKING ========== -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow" data-i18n="contact.eyebrow">الإدارة والحجوزات</p>
+          <h2 class="section-title" data-i18n="contact.title">تواصل معنا لحجز الحفلات</h2>
+          <div class="gold-rule"></div>
+          <p class="body-copy muted" data-i18n="contact.desc">
+            لحجز الحفلات العامة، المهرجانات، الفعاليات الخاصة الفاخرة، التعاونات الإعلامية والفنية — يسعد فريق إدارة أعمال عادل ماسترز بالتواصل معكم.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-row">
+              <span class="contact-label" data-i18n="contact.emailLabel">البريد الإلكتروني للحجوزات</span>
+              <a href="mailto:adil_masters2010@yahoo.com" class="contact-value ltr-value">adil_masters2010@yahoo.com</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label" data-i18n="contact.phoneLabel">هاتف الحجوزات والتنسيق</span>
+              <a href="tel:+12707794092" class="contact-value ltr-value">+1 (270) 779-4092</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label" data-i18n="contact.locationLabel">التواجد والحجوزات</span>
+              <span class="contact-value" data-i18n="contact.locationValue">الولايات المتحدة · متاح للحفلات الدولية</span>
+            </div>
+          </div>
+
+          <!-- 7. Official Social Links Cards -->
+          <div class="social-cards">
+            <a href="https://www.facebook.com/share/1HExfTvoAi/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" class="social-card" id="contact-fb-card">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.6V4.9c-.8-.1-1.6-.2-2.4-.2-2.4 0-4.1 1.5-4.1 4.2V11H7.5v3h2.7v8h3.3Z"/>
+              </svg>
+              <span>Facebook</span>
+            </a>
+            <a href="https://www.youtube.com/@AdilKadhimMasters" target="_blank" rel="noopener noreferrer" class="social-card" id="contact-yt-card">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5a2.7 2.7 0 0 0-1.9 1.9A28.4 28.4 0 0 0 2 12c0 1.6.1 3.2.4 4.8a2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9c.3-1.6.4-3.2.4-4.8s-.1-3.2-.4-4.8ZM10 15.1V8.9l5.2 3.1-5.2 3.1Z"/>
+              </svg>
+              <span>YouTube</span>
+            </a>
+            <a href="https://www.tiktok.com/@adil_masters1?_r=1&_t=ZP-9CQjpC9jTFX" target="_blank" rel="noopener noreferrer" class="social-card" id="contact-tt-card">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.29 0 .58.04.86.12V9.4a6.33 6.33 0 0 0-.86-.06A6.34 6.34 0 0 0 3.14 15.7a6.34 6.34 0 0 0 10.82 4.48 6.31 6.31 0 0 0 1.86-4.48V8.74a8.27 8.27 0 0 0 4.84 1.56V6.86a4.83 4.83 0 0 1-1.07-.17Z"/>
+              </svg>
+              <span>TikTok</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="booking-form reveal reveal-delay" id="booking-form" novalidate>
+          <div class="form-row-two">
+            <div class="field-group">
+              <label for="booking-name" data-i18n="form.name">الاسم الكامل</label>
+              <input type="text" id="booking-name" name="name" required data-i18n-placeholder="form.namePh" placeholder="أدخل اسمك الكريم" />
+            </div>
+            <div class="field-group">
+              <label for="booking-email" data-i18n="form.email">البريد الإلكتروني</label>
+              <input type="email" id="booking-email" name="email" required data-i18n-placeholder="form.emailPh" placeholder="name@example.com" />
+            </div>
+          </div>
+
+          <div class="form-row-two">
+            <div class="field-group">
+              <label for="booking-type" data-i18n="form.type">نوع الطلب</label>
+              <select id="booking-type" name="type">
+                <option value="concert" data-i18n="form.typeConcert">حفل مباشر / مهرجان</option>
+                <option value="private" data-i18n="form.typePrivate">مناسبة خاصة فاخرة</option>
+                <option value="collab" data-i18n="form.typeCollab">تعاون فني أو موسيقي</option>
+                <option value="press" data-i18n="form.typePress">لقاء إعلامي أو صحافة</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="booking-date" data-i18n="form.date">التاريخ المقترح</label>
+              <input type="date" id="booking-date" name="date" />
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="booking-message" data-i18n="form.message">تفاصيل الحدث أو الرسالة</label>
+            <textarea id="booking-message" name="message" rows="4" required data-i18n-placeholder="form.messagePh" placeholder="اذكر المدينة، المكان المتوقع، أو أي تفاصيل إضافية..."></textarea>
+          </div>
+
+          <div class="form-footer">
+            <button type="submit" class="btn btn-gold btn-full" id="booking-submit-btn" data-i18n="form.submit">
+              إرسال طلب الحجز عبر البريد
+            </button>
+            <p class="form-note" id="form-feedback" role="status" aria-live="polite" data-i18n="form.previewNote">
+              سيتم فتح تطبيق البريد لإرسال طلبك مباشرة إلى adil_masters2010@yahoo.com
+            </p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-logo-ar">عادل ماسترز</span>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <span class="footer-logo-en">ADIL MASTERS</span>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home" data-i18n="nav.home">الرئيسية</a>
+        <a href="#about" data-i18n="nav.about">عن الفنان</a>
+        <a href="#music" data-i18n="nav.music">الموسيقى</a>
+        <a href="#videos" data-i18n="nav.videos">الفيديو</a>
+        <a href="#events" data-i18n="nav.events">الحفلات</a>
+        <a href="#contact" data-i18n="nav.contact">تواصل</a>
+      </nav>
+
+      <div class="footer-socials">
+        <a href="https://www.facebook.com/share/1HExfTvoAi/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Facebook">FB</a>
+        <a href="https://www.youtube.com/@AdilKadhimMasters" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YT</a>
+        <a href="https://www.tiktok.com/@adil_masters1?_r=1&_t=ZP-9CQjpC9jTFX" target="_blank" rel="noopener noreferrer" aria-label="TikTok">TT</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p data-i18n="footer.copy">© 2026 عادل ماسترز ADIL MASTERS. جميع الحقوق محفوظة.</p>
+      <p data-i18n="footer.draft">فنان مغترب · عازف اورك وكيتار ومغني اغاني عربية وإنكليزية</p>
+    </div>
+  </footer>
+
+  <!-- ========== STICKY OBSIDIAN AUDIO PLAYER ========== -->
+  <aside class="audio-player" id="audio-player" aria-label="Audio player" aria-hidden="true">
+    <div class="container player-inner">
+      <div class="player-track">
+        <img src="assets/guitar-adil-sq.jpg" alt="" class="player-art" id="player-art" />
+        <div class="player-meta">
+          <strong class="player-title" id="player-title"></strong>
+          <small class="player-artist" data-i18n="brand.primary">عادل ماسترز</small>
+        </div>
+      </div>
+
+      <div class="player-controls-wrap">
+        <div class="player-buttons">
+          <button type="button" class="ctrl-btn" id="player-prev" aria-label="Previous track">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>
+          </button>
+          <button type="button" class="ctrl-btn ctrl-play" id="player-play-toggle" aria-label="Play or pause">
+            <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14Z"/></svg>
+            <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+          </button>
+          <button type="button" class="ctrl-btn" id="player-next" aria-label="Next track">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg>
+          </button>
+        </div>
+        <div class="player-progress-row">
+          <span class="time-label" id="player-current">0:00</span>
+          <div class="progress-bar" id="player-progress-bar" role="slider" aria-label="Track progress" tabindex="0">
+            <div class="progress-fill" id="player-progress-fill"></div>
+          </div>
+          <span class="time-label" id="player-duration">0:30</span>
+        </div>
+      </div>
+
+      <div class="player-extra">
+        <span class="preview-pill" data-i18n="player.preview">معاينة</span>
+        <button type="button" class="ctrl-btn" id="player-close" aria-label="Close player">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ========== VIDEO LIGHTBOX MODAL ========== -->
+  <div class="modal-backdrop" id="video-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="video-modal-title">
+    <div class="modal-card modal-video">
+      <button type="button" class="modal-close" id="video-modal-close" aria-label="Close video modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <div class="video-stage">
+        <img src="assets/concert-stage.jpg" alt="" class="video-stage-img" id="video-modal-img" />
+        <div class="video-stage-overlay">
+          <span class="stage-tag" data-i18n="modal.youtubeReady">معاينة فيديو يوتيوب</span>
+          <p class="stage-note" data-i18n="modal.youtubeNote">أضف رابط الفيديو الرسمي على يوتيوب لاستبدال هذه المعاينة بالمشغل المباشر.</p>
+          <a href="https://www.youtube.com/@AdilKadhimMasters" target="_blank" rel="noopener noreferrer" class="btn btn-gold" id="video-modal-yt-btn">
+            <span data-i18n="modal.openYoutube">مشاهدة على YouTube</span>
+          </a>
+        </div>
+      </div>
+      <div class="modal-body">
+        <h3 id="video-modal-title"></h3>
+        <p id="video-modal-meta" class="muted"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== EVENT RESERVE / NOTIFY MODAL ========== -->
+  <div class="modal-backdrop" id="event-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="event-modal-title">
+    <div class="modal-card modal-event">
+      <button type="button" class="modal-close" id="event-modal-close" aria-label="Close event modal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 6 6 18M6 6l12 12"/></svg>
+      </button>
+      <p class="eyebrow" data-i18n="modal.eventEyebrow">حجز أولوية · قائمة الضيوف</p>
+      <h3 class="modal-title" id="event-modal-title"></h3>
+      <p class="muted" id="event-modal-venue"></p>
+      <form class="event-rsvp-form" id="event-rsvp-form">
+        <div class="field-group">
+          <label for="rsvp-email" data-i18n="form.email">البريد الإلكتروني</label>
+          <input type="email" id="rsvp-email" required data-i18n-placeholder="form.emailPh" placeholder="name@example.com" />
+        </div>
+        <button type="submit" class="btn btn-gold btn-full" data-i18n="modal.eventSubmit">تسجيل الاهتمام</button>
+        <p class="form-note" id="event-rsvp-feedback" role="status"></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========== SUBTLE TOAST ========== -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
