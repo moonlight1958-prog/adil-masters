@@ -1127,6 +1127,98 @@ html[dir="rtl"] .art-play-overlay svg {
   background-color: var(--bg-onyx);
 }
 
+/* TikTok Highlights Section */
+.tiktok-section {
+  background-color: var(--bg-obsidian);
+}
+
+.tiktok-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.tiktok-card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-card);
+  border: 1px solid var(--gold-border);
+  overflow: hidden;
+  min-width: 0;
+  transition: border-color 0.35s var(--ease-luxury), transform 0.35s var(--ease-luxury);
+}
+
+.tiktok-card:hover {
+  border-color: var(--gold-border-strong);
+  transform: translateY(-3px);
+}
+
+.tiktok-embed-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  max-height: 540px;
+  background-color: #050506;
+  overflow: hidden;
+}
+
+.tiktok-iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.tiktok-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+  border-top: 1px solid rgba(201, 162, 75, 0.14);
+}
+
+.tiktok-label {
+  font-size: 0.84rem;
+  color: var(--text-ivory);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tiktok-open-link {
+  font-size: 0.76rem;
+  color: var(--gold-light);
+  border: 1px solid var(--gold-border);
+  padding: 0.32rem 0.72rem;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: all 0.25s ease;
+}
+
+.tiktok-open-link:hover {
+  background-color: var(--gold-tint);
+  border-color: var(--gold-primary);
+  color: var(--text-ivory);
+}
+
+@media (max-width: 980px) {
+  .tiktok-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .tiktok-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tiktok-embed-wrap {
+    max-height: 600px;
+  }
+}
+
 .videos-layout {
   display: grid;
   grid-template-columns: 1.38fr 0.82fr;

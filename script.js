@@ -218,6 +218,39 @@ const SITE_CONFIG = {
       },
     },
   ],
+  // Hand-picked TikTok performances from https://www.tiktok.com/@adil_masters1
+  tiktoks: [
+    {
+      id: '7673032794662030622',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7673032794662030622',
+      label: { ar: 'مختارات TikTok · 01', en: 'TikTok Highlight · 01' },
+    },
+    {
+      id: '7673029940622773534',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7673029940622773534',
+      label: { ar: 'مختارات TikTok · 02', en: 'TikTok Highlight · 02' },
+    },
+    {
+      id: '7673027641187814686',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7673027641187814686',
+      label: { ar: 'مختارات TikTok · 03', en: 'TikTok Highlight · 03' },
+    },
+    {
+      id: '7672977601543048479',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7672977601543048479',
+      label: { ar: 'مختارات TikTok · 04', en: 'TikTok Highlight · 04' },
+    },
+    {
+      id: '7644004702044081439',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7644004702044081439',
+      label: { ar: 'مختارات TikTok · 05', en: 'TikTok Highlight · 05' },
+    },
+    {
+      id: '7557284043838999839',
+      url: 'https://www.tiktok.com/@adil_masters1/video/7557284043838999839',
+      label: { ar: 'مختارات TikTok · 06', en: 'TikTok Highlight · 06' },
+    },
+  ],
   // Add confirmed live concerts here anytime
   events: [],
 };
@@ -231,6 +264,7 @@ const I18N = {
     'nav.about': 'عن الفنان',
     'nav.music': 'الموسيقى',
     'nav.videos': 'الفيديو',
+    'nav.tiktok': 'TikTok',
     'nav.events': 'الحفلات',
     'nav.contact': 'تواصل وحجز',
     'hero.eyebrow': 'الموقع الرسمي للفنان',
@@ -275,6 +309,10 @@ const I18N = {
     'videos.v1.meta': '255 مشاهدة · @AdilKadhimMasters',
     'videos.v2.title': 'اتدللي يابنية — عادل ماسترز',
     'videos.v2.meta': '386 مشاهدة · @AdilKadhimMasters',
+    'tiktok.eyebrow': 'تيك توك الرسمي · @adil_masters1',
+    'tiktok.title': 'مختارات TikTok',
+    'tiktok.viewAll': 'زيارة حساب @adil_masters1',
+    'tiktok.watch': 'فتح في TikTok',
     'events.eyebrow': 'الجولة المباشرة',
     'events.title': 'الحفلات والفعاليات الحية',
     'events.filterAll': 'الكل',
@@ -325,6 +363,7 @@ const I18N = {
     'nav.about': 'About',
     'nav.music': 'Music',
     'nav.videos': 'Videos',
+    'nav.tiktok': 'TikTok',
     'nav.events': 'Events',
     'nav.contact': 'Booking',
     'hero.eyebrow': 'Official website for the artist',
@@ -369,6 +408,10 @@ const I18N = {
     'videos.v1.meta': '255 views · @AdilKadhimMasters',
     'videos.v2.title': 'Etdalali Ya Bunaya — Adil Masters',
     'videos.v2.meta': '386 views · @AdilKadhimMasters',
+    'tiktok.eyebrow': 'Official TikTok · @adil_masters1',
+    'tiktok.title': 'TikTok Highlights',
+    'tiktok.viewAll': 'Visit @adil_masters1',
+    'tiktok.watch': 'Open on TikTok',
     'events.eyebrow': 'Live Tour',
     'events.title': 'Live Concert Events',
     'events.filterAll': 'All',
@@ -469,9 +512,55 @@ function applyLanguage(lang) {
 
   // Update dynamic sections
   renderTracks();
+  renderTikToks();
   renderEvents(currentEventFilter);
   updatePlayerUI();
   updateFeaturedPlayLabel();
+}
+
+/* ---------- Render TikTok Highlights (mounts iframes once) ---------- */
+function renderTikToks() {
+  const grid = document.getElementById('tiktok-grid');
+  if (!grid || !SITE_CONFIG.tiktoks?.length) return;
+
+  if (!grid.hasChildNodes() || !grid.querySelector('.tiktok-card')) {
+    grid.innerHTML = SITE_CONFIG.tiktoks
+      .map(
+        (item, idx) => `
+          <article class="tiktok-card" data-tiktok-idx="${idx}">
+            <div class="tiktok-embed-wrap">
+              <iframe
+                class="tiktok-iframe"
+                src="https://www.tiktok.com/player/v1/${item.id}?embed_from=oembed&music_info=1&description=1&autoplay=0"
+                title="${item.label[currentLang]}"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+                loading="lazy"
+              ></iframe>
+            </div>
+            <div class="tiktok-card-footer">
+              <span class="tiktok-label">${item.label[currentLang]}</span>
+              <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="tiktok-open-link">${t('tiktok.watch')}</a>
+            </div>
+          </article>
+        `
+      )
+      .join('');
+    return;
+  }
+
+  // Update only localized labels when switching AR/EN so iframes never reload
+  grid.querySelectorAll('.tiktok-card').forEach((card) => {
+    const idx = Number(card.getAttribute('data-tiktok-idx'));
+    const item = SITE_CONFIG.tiktoks[idx];
+    if (!item) return;
+    const label = card.querySelector('.tiktok-label');
+    const link = card.querySelector('.tiktok-open-link');
+    const iframe = card.querySelector('.tiktok-iframe');
+    if (label) label.textContent = item.label[currentLang];
+    if (link) link.textContent = t('tiktok.watch');
+    if (iframe) iframe.title = item.label[currentLang];
+  });
 }
 
 function updateFeaturedPlayLabel() {
